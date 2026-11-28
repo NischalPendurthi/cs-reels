@@ -1,13 +1,13 @@
 {
  "pointer": {
-  "dbms": 13,
-  "coa": 13,
-  "aiml": 13,
-  "cpp": 12,
-  "os": 12,
-  "cn": 12
+  "dbms": 14,
+  "coa": 14,
+  "aiml": 14,
+  "cpp": 14,
+  "os": 14,
+  "cn": 13
  },
- "rotation": 0,
+ "rotation": 2,
  "processed": {
   "RdZSrD4DUvs": "2026-11-14",
   "IZ_PnVXtMeY": "2026-11-14",
@@ -238,7 +238,19 @@
   "pSWRT9pObX0": "2026-11-27",
   "yPXekKor_4M": "2026-11-27",
   "flnw78uhFkE": "2026-11-27",
-  "zgQvlR3nwKc": "2026-11-27"
+  "zgQvlR3nwKc": "2026-11-27",
+  "XZDx41woDoI": "2026-11-28",
+  "X2cLpzFRMT4": "2026-11-28",
+  "MFazkaZKs1s": "2026-11-28",
+  "5sZo3SrLrGA": "2026-11-28",
+  "wmyVODy_WD8": "2026-11-28",
+  "E0QhZ6tNoRg": "2026-11-28",
+  "H4SDPLiUnv4": "2026-11-28",
+  "grk4QUDveFw": "2026-11-28",
+  "iX1uGr6Si0E": "2026-11-28",
+  "hSEWD2XIcL4": "2026-11-28",
+  "xn0h8nCSjWg": "2026-11-28",
+  "cll-lsNK_N4": "2026-11-28"
  },
  "runs": [
   {
@@ -456,6 +468,18 @@
     "coa": 3
    },
    "cost_usd": 0.2881
+  },
+  {
+   "date": "2026-11-28",
+   "clips": 13,
+   "lectures": 7,
+   "shorts": 1,
+   "byTopic": {
+    "cn": 2,
+    "dbms": 6,
+    "coa": 5
+   },
+   "cost_usd": 0.7064
   }
  ],
  "channel_names": {
@@ -491,7 +515,7 @@
   "YannicKilcher": "Yannic Kilcher",
   "SerranoAcademy": "Luis Serrano Academy"
  },
- "last_run": "2026-11-27",
+ "last_run": "2026-11-28",
  "creator_indian": {
   "CppCon": false,
   "Yannic Kilcher": false,
@@ -515,6 +539,7 @@
   "Luis Serrano Academy": false,
   "Meeting Cpp": false,
   "Stanford Online": false,
-  "Computerphile": false
+  "Computerphile": false,
+  "Alexander Amini": false
  }
 }
