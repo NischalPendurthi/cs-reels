@@ -1,13 +1,13 @@
 {
  "pointer": {
-  "dbms": 14,
-  "coa": 14,
-  "aiml": 14,
-  "cpp": 14,
-  "os": 14,
-  "cn": 13
+  "dbms": 16,
+  "coa": 15,
+  "aiml": 15,
+  "cpp": 15,
+  "os": 15,
+  "cn": 15
  },
- "rotation": 2,
+ "rotation": 4,
  "processed": {
   "RdZSrD4DUvs": "2026-11-14",
   "IZ_PnVXtMeY": "2026-11-14",
@@ -250,7 +250,9 @@
   "iX1uGr6Si0E": "2026-11-28",
   "hSEWD2XIcL4": "2026-11-28",
   "xn0h8nCSjWg": "2026-11-28",
-  "cll-lsNK_N4": "2026-11-28"
+  "cll-lsNK_N4": "2026-11-28",
+  "0RW-aV93Rns": "2026-11-29",
+  "YFXABIEXO04": "2026-11-29"
  },
  "runs": [
   {
@@ -480,6 +482,14 @@
     "coa": 5
    },
    "cost_usd": 0.7064
+  },
+  {
+   "date": "2026-11-29",
+   "clips": 0,
+   "lectures": 6,
+   "shorts": 0,
+   "byTopic": {},
+   "cost_usd": 0.0
   }
  ],
  "channel_names": {
@@ -540,6 +550,7 @@
   "Meeting Cpp": false,
   "Stanford Online": false,
   "Computerphile": false,
-  "Alexander Amini": false
+  "Alexander Amini": false,
+  "Ben Eater": false
  }
 }
