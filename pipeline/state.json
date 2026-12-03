@@ -1,13 +1,13 @@
 {
  "pointer": {
-  "dbms": 20,
-  "coa": 19,
-  "aiml": 19,
-  "cpp": 19,
-  "os": 19,
-  "cn": 19
+  "dbms": 21,
+  "coa": 21,
+  "aiml": 21,
+  "cpp": 20,
+  "os": 20,
+  "cn": 20
  },
- "rotation": 4,
+ "rotation": 0,
  "processed": {
   "RdZSrD4DUvs": "2026-11-14",
   "IZ_PnVXtMeY": "2026-11-14",
@@ -282,7 +282,10 @@
   "Q0irm6xzNNk": "2026-12-02",
   "4VGkRXVM5fk": "2026-12-02",
   "3TrMyTuooHU": "2026-12-02",
-  "hnMz2i_gSCs": "2026-12-02"
+  "hnMz2i_gSCs": "2026-12-02",
+  "kG2lAPBF7zA": "2026-12-03",
+  "89NND-Ca0yY": "2026-12-03",
+  "SWzHOJZZ-T4": "2026-12-03"
  },
  "runs": [
   {
@@ -556,6 +559,14 @@
     "dbms": 11
    },
    "cost_usd": 0.3614
+  },
+  {
+   "date": "2026-12-03",
+   "clips": 0,
+   "lectures": 4,
+   "shorts": 0,
+   "byTopic": {},
+   "cost_usd": 0.0
   }
  ],
  "channel_names": {
