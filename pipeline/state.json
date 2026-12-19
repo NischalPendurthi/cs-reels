@@ -1,13 +1,13 @@
 {
  "pointer": {
-  "dbms": 34,
-  "coa": 34,
-  "aiml": 34,
-  "cpp": 34,
-  "os": 34,
-  "cn": 33
+  "dbms": 36,
+  "coa": 35,
+  "aiml": 35,
+  "cpp": 35,
+  "os": 35,
+  "cn": 35
  },
- "rotation": 2,
+ "rotation": 4,
  "processed": {
   "RdZSrD4DUvs": "2026-11-14",
   "IZ_PnVXtMeY": "2026-11-14",
@@ -347,7 +347,17 @@
   "I7zvCSGMkoc": "2026-12-18",
   "no7EQkOiHQM": "2026-12-18",
   "g_X5g3xw43Q": "2026-12-18",
-  "WgVSq-sgHOc": "2026-12-18"
+  "WgVSq-sgHOc": "2026-12-18",
+  "vxgH6r-II2Q": "2026-12-19",
+  "gBygn3cVP80": "2026-12-19",
+  "mE7IDf2SmJg": "2026-12-19",
+  "cpkDQaYttR4": "2026-12-19",
+  "DSKgPAOBCV0": "2026-12-19",
+  "SYJJxmoLVIY": "2026-12-19",
+  "dXC7gNx-kp8": "2026-12-19",
+  "XsLK3tPy9SI": "2026-12-19",
+  "a8mPKBxQ9No": "2026-12-19",
+  "L2UMyb9PIHI": "2026-12-19"
  },
  "runs": [
   {
@@ -737,6 +747,19 @@
     "cpp": 2
    },
    "cost_usd": 0.6257
+  },
+  {
+   "date": "2026-12-19",
+   "clips": 24,
+   "lectures": 5,
+   "shorts": 2,
+   "byTopic": {
+    "cn": 7,
+    "aiml": 7,
+    "cpp": 6,
+    "dbms": 4
+   },
+   "cost_usd": 0.5317
   }
  ],
  "channel_names": {
@@ -772,7 +795,7 @@
   "YannicKilcher": "Yannic Kilcher",
   "SerranoAcademy": "Luis Serrano Academy"
  },
- "last_run": "2026-12-18",
+ "last_run": "2026-12-19",
  "creator_indian": {
   "CppCon": false,
   "Yannic Kilcher": false,
