@@ -1,13 +1,13 @@
 {
  "pointer": {
-  "dbms": 42,
-  "coa": 42,
-  "aiml": 42,
-  "cpp": 42,
-  "os": 42,
-  "cn": 41
+  "dbms": 44,
+  "coa": 43,
+  "aiml": 43,
+  "cpp": 43,
+  "os": 43,
+  "cn": 43
  },
- "rotation": 2,
+ "rotation": 4,
  "processed": {
   "RdZSrD4DUvs": "2026-11-14",
   "IZ_PnVXtMeY": "2026-11-14",
@@ -379,7 +379,8 @@
   "LaDRWycC7Iw": "2026-12-23",
   "ec56a8wmfRk": "2026-12-23",
   "zxagGtF9MeU": "2026-12-23",
-  "_kstkMF-lQQ": "2026-12-23"
+  "_kstkMF-lQQ": "2026-12-23",
+  "1CjVTCiY4fc": "2026-12-26"
  },
  "runs": [
   {
@@ -837,6 +838,14 @@
    "shorts": 0,
    "byTopic": {},
    "cost_usd": 0.0
+  },
+  {
+   "date": "2026-12-26",
+   "clips": 0,
+   "lectures": 0,
+   "shorts": 1,
+   "byTopic": {},
+   "cost_usd": 0.0
   }
  ],
  "channel_names": {
@@ -872,7 +881,7 @@
   "YannicKilcher": "Yannic Kilcher",
   "SerranoAcademy": "Luis Serrano Academy"
  },
- "last_run": "2026-12-24",
+ "last_run": "2026-12-26",
  "creator_indian": {
   "CppCon": false,
   "Yannic Kilcher": false,
